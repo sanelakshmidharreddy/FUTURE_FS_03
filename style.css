@@ -1,0 +1,317 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 10%;
+  background: #0f172a;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-area img {
+  height: 130px;
+}
+
+.logo-area span {
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #ffffff;
+}
+
+.header-btn {
+  background: #22c55e;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: white;
+}
+
+.hero-text {
+  max-width: 620px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 15px 32px;
+  background: #ff4d4d;
+  color: white;
+  text-decoration: none;
+  border-radius: 35px;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* DARK SECTION */
+.dark {
+  background: #0f172a;
+  color: white;
+}
+
+.dark .card {
+  background: #1e293b;
+}
+
+/* WORK BUTTON */
+.work-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+/* PRICE */
+.price .old-price {
+  text-decoration: line-through;
+}
+
+.price .new-price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #dc2626;
+}
+
+/* CONTACT */
+.cta {
+  background: linear-gradient(135deg, #eafff2, #d1fae5);
+  color: #064e3b;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 36px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+  color: #aaa;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background: #22c55e;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 28px;
+  line-height: 60px;
+  box-shadow: 0 10px 25px rgba(34,197,94,0.5);
+  z-index: 999;
+  text-decoration: none;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .logo-area img { height: 50px; }
+  .logo-area span { font-size: 22px; }
+  .hero-text h1 { font-size: 32px; }
+}
+
+/* QR SECTION */
+.qr-section {
+  text-align: center;
+  padding: 60px 8%;
+  background: #f8fafc;
+}
+
+.qr-section h2 {
+  font-size: 28px;
+  color: #0f4c81;
+  margin-bottom: 10px;
+}
+
+.qr-section p {
+  color: #475569;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.qr-image {
+  width: 220px;
+  max-width: 80%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Referral Cashback */
+.referral {
+  background: linear-gradient(135deg, #fff3cd, #ffe69c);
+  padding: 25px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 900px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.referral h2 {
+  color: #b8860b;
+  margin-bottom: 12px;
+}
+
+.referral p {
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.referral .note {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #5c4400;
+}
+.footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* ============================= */
+/* PROJECT CARD BASE STYLE       */
+/* ============================= */
+
+.project-card {
+  border-radius: 16px;
+  padding: 22px;
+  background: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================= */
+/* WORK BUTTON (COMMON)          */
+/* ============================= */
+
+.work-btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.work-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* HOSPITAL PROJECT              */
+/* ============================= */
+
+.project-card.hospital {
+  background: #e7f1ff;
+  border-left: 6px solid #1e88e5;
+}
+
+.project-card.hospital .work-btn {
+  background: #1e88e5;
+}
+
+/* ============================= */
+/* GOVERNMENT / MEESEVA          */
+/* ============================= */
+
+.project-card.govt {
+  background: #e8f5e9;
+  border-left: 6px solid #2e7d32;
+}
+
+.project-card.govt .work-btn {
+  background: #2e7d32;
+}
+
+/* ============================= */
+/* BEAUTY PARLOUR                */
+/* ============================= */
+
+.project-card.beauty {
+  background: #fff0f6;
+  border-left: 6px solid #d81b60;
+}
+
+.project-card.beauty .work-btn {
+  background: #d81b60;
+}
